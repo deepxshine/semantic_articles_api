@@ -3,12 +3,12 @@ app:
   port: 8080
 
 qdrant:
-  url: "http://host.docker.internal:6333"
+  url: "  http://0.0.0.0:6333"
   collection: "articles"
   vector_size: 384
 
 redis:
-  url: "redis_client://host.docker.internal:6379"
+  url: "redis://0.0.0.0:6379"
   db: 0
   cache_ttl_seconds: 600
 
